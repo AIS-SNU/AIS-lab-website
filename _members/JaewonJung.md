@@ -87,8 +87,11 @@ I am a Ph.D candidate in the Department of Electrical and Computer Engineering a
 
 
 # Awards and Honors
-* **[Yulchon AI Star Scholarships](https://aiis.snu.ac.kr/bbs/board.php?bo_table=eng4_3) ($8,000) (September 2024)**
-  * Youlchon Foundation & SNU AI Institute
+* **Outstanding Research Award (November 2026)**
+  * Annual Research Symposium, Automation and Systems Research Institute, Seoul National University
+
+* **[Yulchon AI Star Scholarship](https://aiis.snu.ac.kr/bbs/board.php?bo_table=eng4_3) (September 2024)**
+  * Youlchon Foundation & Seoul National University AI Institute
 
 * **Best Paper Award Honorable Mention (March 2024)**
   * Smart-Infinity: Fast Large Language Model Training using Near-Storage Processing on a Real System (HPCA'24)
@@ -98,7 +101,7 @@ I am a Ph.D candidate in the Department of Electrical and Computer Engineering a
 
 * **LG Display AI & Big Data Competition (December 2022)**
   * Excellence prize
-  * Hosted by LG Display and Yonsei university
+  * Hosted by LG Display and Yonsei University
 
 * **2021 Data Creator Camp (October 2021)**
   * Excellence prize
