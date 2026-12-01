@@ -71,7 +71,10 @@
   - Jaeyong Song
   - Beidi Chen
   - Jinho Lee
+  link: https://aclanthology.org/2026.emnlp-main.477/
   buttons:
+  - type: paper
+    link: https://aclanthology.org/2026.emnlp-main.477/
   - type: arxiv
     link: https://arxiv.org/abs/2608.28389
   - type: github
@@ -696,7 +699,7 @@
   - Jinho Lee
   publisher: Computer Vision and Pattern Recognition Conference (CVPR)
   date: '2024-03-09'
-  link: https://doi.org/gts4bt
+  link: https://openaccess.thecvf.com/content/CVPR2024/html/Jung_PeerAiD_Improving_Adversarial_Distillation_from_a_Specialized_Peer_Tutor_CVPR_2024_paper.html
   buttons:
   - type: arxiv
     link: https://arxiv.org/abs/2403.06668
