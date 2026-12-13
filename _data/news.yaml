@@ -1,10 +1,11 @@
-- content: 'Two papers have been accepted to HPCA. Congratulations to the authors and see you in Salt Lake City!
+- content: 'Three papers have been accepted to HPCA. Congratulations to the authors and see you in Salt Lake City!
                         <ul>
                         <li><u>SuperMoE: Fast MoE Inference on Superchips with Efficient Prefetcher and Saturation-Driven Scheduling</u></li>
                         <li><u>DORA: An FPGA-based DRAM Emulator for End-to-End Memory System Exploration</u></li>
+                        <li><u>PSA: Accelerating On-device Long-Context LLM Inference with PIM-Centric Sparse Attention</u></li>
                         </ul>'
-  print_date: Nov. 2026
-  date: 2026-11-10
+  print_date: Dec. 2026
+  date: 2026-12-13
 
 - content: 'Our paper <u>NAVIS: Concurrent Search and Update with Low Position-Seeking Overhead in On-SSD Graph-Based Vector Search</u> has been accepted to VLDB 2027, a collaboration with USC Networked Systems Lab.'
   print_date: Oct. 2026
