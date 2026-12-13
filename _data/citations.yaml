@@ -40,6 +40,26 @@
   id: ''
   plugin: sources.py
   file: sources.yaml
+- title: 'PSA: Accelerating On-device Long-Context LLM Inference with PIM-Centric
+    Sparse Attention'
+  authors:
+  - Seongmin Na
+  - Changmin Shin
+  - Jun Sung
+  - Woobeen Jo
+  - Woohyuck Park
+  - Minseong Kim
+  - Dongha Jung
+  - Haekang Jung
+  - Jinho Lee
+  date: '2027-03-20'
+  publisher: International Symposium on High-Performance Computer Architecture (HPCA)
+  tags:
+  - Top Conf.
+  - Arch.
+  id: ''
+  plugin: sources.py
+  file: sources.yaml
 - title: 'NAVIS: Concurrent Search and Update with Low Position-Seeking Overhead in
     On-SSD Graph-Based Vector Search'
   authors:
