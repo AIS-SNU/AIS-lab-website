@@ -1,3 +1,11 @@
+- content: 'Two papers have been accepted to ICLR 2027. A big congratulations to all the authors on this exciting achievement!
+                        <ul>
+                        <li><a href="https://openreview.net/forum?id=uPstvqOoai">ORQA: Fast and Memory-Efficient Hybrid Reasoning with a Quantized Reasoner</a></li>
+                        <li><a href="https://openreview.net/forum?id=TA78JcVQac">I-DiT: Integer-Only Quantization for Diffusion Transformers</a></li>
+                        </ul>'
+  print_date: Dec. 2026
+  date: 2026-12-17
+
 - content: 'Three papers have been accepted to HPCA. Congratulations to the authors and see you in Salt Lake City!
                         <ul>
                         <li><u>SuperMoE: Fast MoE Inference on Superchips with Efficient Prefetcher and Saturation-Driven Scheduling</u></li>
