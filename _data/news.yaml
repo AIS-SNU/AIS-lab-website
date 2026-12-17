@@ -1,7 +1,7 @@
 - content: 'Two papers have been accepted to ICLR 2027. A big congratulations to all the authors on this exciting achievement!
                         <ul>
-                        <li><a href="https://openreview.net/forum?id=uPstvqOoai">ORQA: Fast and Memory-Efficient Hybrid Reasoning with a Quantized Reasoner</a></li>
-                        <li><a href="https://openreview.net/forum?id=TA78JcVQac">I-DiT: Integer-Only Quantization for Diffusion Transformers</a></li>
+                        <li><u>ORQA: Fast and Memory-Efficient Hybrid Reasoning with a Quantized Reasoner</u></li>
+                        <li><u>I-DiT: Integer-Only Quantization for Diffusion Transformers</u></li>
                         </ul>'
   print_date: Dec. 2026
   date: 2026-12-17
